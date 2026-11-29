@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>レンジブロック 流用表</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23b45309%22/%3E%3Cpath d=%22M8 12h12l-3-3M24 20H12l3 3%22 stroke=%22%23fff%22 stroke-width=%222.4%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<style>
+:root { --bg:#f8fafc; --card:#fff; --line:#e2e8f0; --tx:#0f172a; --sub:#334155; --mut:#64748b; --th:#f1f5f9; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:'Noto Sans JP',sans-serif; background:var(--bg); color:var(--tx); padding:2rem 1rem; font-size:14px; line-height:1.7; }
+.page { max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:1.5rem; }
+h1 { font-size:1.5rem; font-weight:900; }
+h2 { font-size:1rem; font-weight:900; margin-bottom:.75rem; padding-bottom:.4rem; border-bottom:2px solid var(--line); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1.25rem 1.5rem; }
+.meta { font-size:.8rem; color:var(--mut); margin-top:.3rem; }
+a { color:#2563eb; }
+ul,ol { padding-left:1.2rem; display:flex; flex-direction:column; gap:.25rem; }
+.tw { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:.85rem; }
+th { background:var(--th); font-weight:700; padding:.5rem .75rem; text-align:left; white-space:nowrap; }
+td { padding:.45rem .75rem; border-top:1px solid var(--line); vertical-align:top; color:var(--sub); }
+.num { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.note { background:#fff7ed; border-left:3px solid #f97316; padding:.6rem .9rem; border-radius:4px; font-size:.82rem; color:#7c2d12; margin-top:.75rem; }
+.figs { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.fig svg { width:100%; height:auto; display:block; }
+.legend { display:flex; flex-wrap:wrap; gap:.4rem 1rem; font-size:.75rem; color:#475569; margin-top:.4rem; }
+.legend i { display:inline-block; width:12px; height:12px; border-radius:2px; vertical-align:-2px; margin-right:.3rem; border:1px solid #94a3b8; }
+.cap { font-size:.75rem; color:var(--mut); margin-top:.3rem; }
+@media (max-width:600px) { body { padding:1rem; } .card { padding:1rem; } .figs { grid-template-columns:1fr; } }
+</style>
+</head>
+<body><div class="page">
+<div>
+  <h1>レンジブロック 流用表（旧 → 新）</h1>
+  <p class="meta">2026-11-29 夜。組み立て済みのブロックを、RE-WF276を置き、レンジの後ろの下段に燃料缶とはかりを入れる形に組み替える。寸法はBlenderモデル（hiace_interior.blend）から。12mm合板。金具は省いた。 ／ <a href="hiace_cut_range.html">レンジブロック 部品表（前の改造案・組み立て図）</a></p>
+</div>
+
+<div class="card"><h2>まとめ</h2>
+  <ul>
+    <li>板18点のうち、<b>そのまま1・切って使う15</b>。<b>新しく要るのは D-6 の1枚だけ（12mm合板 469×408）</b></li>
+    <li>前後（車両の前後）を31詰める（ブロックの外寸 493×695×629）</li>
+    <li>レンジ：棚板D-5（床から209〜221）の上。D-6はレンジの後ろ（通路側の端から439〜451）</li>
+    <li>レンジの後ろの<b>下段</b>：床板D-16（469×232）の上に、<b>はかり（300×160×高さ46.7）と燃料缶</b>。内のり 469×232×高さ357。出し入れはスライドドア側から。缶の口の上に20の余裕（缶は引き出して給油）</li>
+    <li>レンジの後ろの<b>上段</b>：後ろの棚D-15（床から369〜381）の上、469×232×高さ236（天板の下の角材の下は216）</li>
+    <li>燃料缶はスライドドア側に寄せ、D-2側に144を空けた。FFヒーターの温風ホースはここを上がり、D-7の丸穴からダクトの所へ抜ける</li>
+    <li>引き出しは奥行を35短く（箱 320×425）</li>
+  </ul>
+</div>
+
+<div class="card"><h2>断面（スライドドア側から見た図）</h2>
+  <div class="figs"><div class="fig"><svg viewBox="0 0 408 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="旧（今の組み立て済み）"><text x="30" y="13" font-size="12" font-weight="700">旧（今の組み立て済み）</text><rect x="30.0" y="20.0" width="347.5" height="6.0" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="371.5" y="26.0" width="6.0" height="308.5" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="30.0" y="219.0" width="341.5" height="6.0" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="283.0" y="26.0" width="6.0" height="193.0" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="283.0" y="225.0" width="6.0" height="109.5" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="55.5" y="34.0" width="217.5" height="185.0" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/><text x="164.2" y="130.5" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">レンジ（旧）</text><rect x="36.0" y="243.0" width="230.0" height="90.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/><text x="151.0" y="292.0" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">引き出し</text><rect x="289.0" y="26.0" width="82.5" height="193.0" fill="#fff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/><text x="330.2" y="126.5" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">上段の奥</text><rect x="289.0" y="225.0" width="82.5" height="109.5" fill="#fff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/><text x="330.2" y="283.8" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">下段の奥</text><text x="203.8" y="27.0" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-1</text><text x="374.5" y="184.2" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-4</text><text x="200.8" y="226.0" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-5</text><text x="286.0" y="126.5" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-6</text><text x="286.0" y="283.8" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-7</text><line x1="20" y1="334.5" x2="387.5" y2="334.5" stroke="#94a3b8" stroke-width="2"/><text x="30" y="350.5" font-size="10" fill="#64748b">← 通路側</text><text x="377.5" y="350.5" font-size="10" fill="#64748b" text-anchor="end">壁側（ステップの上）→</text><text x="30" y="366.5" font-size="10" fill="#64748b">D-6とD-7は通路側の端から506〜518。棚板D-5は床から219〜231。</text></svg></div><div class="fig"><svg viewBox="0 0 408 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="新（燃料缶を下段の奥に）"><text x="30" y="13" font-size="12" font-weight="700">新（燃料缶を下段の奥に）</text><rect x="30.0" y="20.0" width="347.5" height="6.0" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="371.5" y="26.0" width="6.0" height="308.5" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="30.0" y="224.0" width="219.5" height="6.0" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="249.5" y="26.0" width="6.0" height="204.0" fill="#fca5a5" stroke="#475569" stroke-width="1.2"/><rect x="249.5" y="230.0" width="6.0" height="104.5" fill="#f5e6c8" stroke="#475569" stroke-width="1.2"/><rect x="255.5" y="144.0" width="116.0" height="6.0" fill="#fde68a" stroke="#475569" stroke-width="1.2"/><rect x="255.5" y="328.5" width="116.0" height="6.0" fill="#fde68a" stroke="#475569" stroke-width="1.2"/><rect x="56.0" y="29.0" width="192.5" height="195.0" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/><text x="152.2" y="130.5" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">RE-WF276</text><rect x="36.0" y="243.0" width="212.5" height="90.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/><text x="142.2" y="292.0" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">引き出し</text><rect x="273.5" y="305.1" width="80.0" height="23.4" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/><rect x="269.5" y="175.2" width="88.0" height="130.0" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/><text x="313.5" y="244.2" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">軽油缶</text><rect x="301.0" y="160.2" width="25.0" height="15.0" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/><rect x="255.5" y="26.0" width="116.0" height="118.0" fill="#fff" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/><text x="313.5" y="89.0" font-size="11" text-anchor="middle" font-weight="700" fill="#0f172a">上段の奥</text><text x="203.8" y="27.0" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-1</text><text x="374.5" y="184.2" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-4</text><text x="139.8" y="231.0" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-5</text><text x="252.5" y="132.0" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-6</text><text x="252.5" y="286.2" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-7</text><text x="313.5" y="151.0" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-15</text><text x="313.5" y="335.5" font-size="10" font-weight="900" text-anchor="middle" fill="#b45309">D-16</text><text x="313.5" y="317.0" font-size="9" text-anchor="middle" fill="#334155">はかり</text><line x1="20" y1="334.5" x2="387.5" y2="334.5" stroke="#94a3b8" stroke-width="2"/><text x="30" y="350.5" font-size="10" fill="#64748b">← 通路側</text><text x="377.5" y="350.5" font-size="10" fill="#64748b" text-anchor="end">壁側（ステップの上）→</text><text x="30" y="366.5" font-size="10" fill="#64748b">D-6とD-7は通路側の端から439〜451。棚板D-5は床から209〜221。</text></svg></div></div>
+  <div class="legend"><span><i style="background:#f5e6c8"></i>旧の板を使う</span><span><i style="background:#fde68a"></i>旧の板の切れ端・別の板から作る</span><span><i style="background:#fca5a5"></i>新しい板</span></div>
+</div>
+
+<div class="card"><h2>流用表</h2>
+  <p class="cap">寸法は 横×縦（mm）。「車両前方の端」はスライドドア側の端。のこ刃の分を考えて、印は切り落とす側に。</p>
+  <div class="tw"><table><tr><th>新しいブロックの部品</th><th>使う板</th><th>旧の寸法</th><th>新の寸法</th><th>加工</th></tr><tr style="background:#fff"><td><b>D-1 天板</b></td><td>旧D-1</td><td class="num">512×695</td><td class="num"><b>481×695</b></td><td>車両前方の端を31切る</td></tr><tr style="background:#f0fdf4"><td><b>D-2 側板（リアドア側）</b></td><td>旧D-2</td><td class="num">695×617</td><td class="num"><b>695×617</b></td><td>そのまま</td></tr><tr style="background:#fff"><td><b>D-3 側板（レンジの横）</b></td><td>旧D-3</td><td class="num">518×629</td><td class="num"><b>451×629</b></td><td>壁側の端を67切る（切り欠きは作らない）</td></tr><tr style="background:#fff"><td><b>D-4 背板（壁側）</b></td><td>旧D-4</td><td class="num">500×617</td><td class="num"><b>469×617</b></td><td>車両前方の端を31切る</td></tr><tr style="background:#fff"><td><b>D-5 棚板（レンジの下）</b></td><td>旧D-5</td><td class="num">500×683</td><td class="num"><b>469×439</b></td><td>車両前方の端を31、壁側の端を244切り落とす（切り落とした方は D-15 に使う）</td></tr><tr style="background:#fefce8"><td><b>D-15 後ろの棚（新しい部品）</b></td><td>旧D-5の切り落とし</td><td class="num">（469×約241）</td><td class="num"><b>469×232</b></td><td>壁側の端をそろえて232に</td></tr><tr style="background:#fef2f2"><td><b>D-6 間仕切り 上</b></td><td><b>新しい板</b></td><td class="num">（旧500×386は高さが足りない）</td><td class="num"><b>469×408</b></td><td>12mm合板から切る</td></tr><tr style="background:#fefce8"><td><b>D-16 床（新しい部品）</b></td><td>旧D-6</td><td class="num">500×386</td><td class="num"><b>469×232</b></td><td>31と154を切る</td></tr><tr style="background:#fff"><td><b>D-7 間仕切り 下</b></td><td>旧D-7</td><td class="num">500×219</td><td class="num"><b>469×209</b></td><td>車両前方の端を31、上端を10。φ105の穴はD-2側の端から18〜122・床から58〜162のまま</td></tr><tr style="background:#fff"><td><b>D-8 引き出し 前板</b></td><td>旧D-8</td><td class="num">357×215</td><td class="num"><b>326×205</b></td><td>車両前方の端を31、上端を10</td></tr><tr style="background:#fff"><td><b>D-9 引き出し 底板</b></td><td>旧D-9</td><td class="num">351×460</td><td class="num"><b>320×425</b></td><td>車両前方の端を31、壁側の端を35</td></tr><tr style="background:#fff"><td><b>D-10 引き出し 側板（リアドア側）</b></td><td>旧D-10</td><td class="num">460×156</td><td class="num"><b>425×156</b></td><td>壁側の端を35</td></tr><tr style="background:#fff"><td><b>D-11 引き出し 側板（車両前方）</b></td><td>旧D-11</td><td class="num">460×156</td><td class="num"><b>425×156</b></td><td>壁側の端を35</td></tr><tr style="background:#fff"><td><b>D-12 引き出し 後ろの板</b></td><td>旧D-12</td><td class="num">327×156</td><td class="num"><b>296×156</b></td><td>端を31</td></tr><tr style="background:#fff"><td><b>D-13 ダクト前板</b></td><td>旧D-13</td><td class="num">140×215</td><td class="num"><b>140×205</b></td><td>上端を10（φ92の穴はそのまま）</td></tr><tr style="background:#fff"><td><b>D-14 間仕切り（ダクト）</b></td><td>旧D-14</td><td class="num">474×219</td><td class="num"><b>427×209</b></td><td>壁側の端を47、上端を10（手を入れる丸穴は通路側なので残る）</td></tr><tr style="background:#fff"><td><b>角材20×20（天板の下）2本</b></td><td>旧の角材</td><td class="num">480</td><td class="num"><b>449</b></td><td>端を31切る</td></tr><tr style="background:#f8fafc"><td><b>D-14のスペーサー2個</b></td><td>旧</td><td class="num">20×20×30</td><td class="num"><b>—</b></td><td>使わない</td></tr></table></div>
+</div>
+
+<div class="card"><h2>買う・用意する物</h2>
+  <ul>
+    <li><b>12mm合板 469×408 を1枚</b>（D-6）。手持ちの余りにこの大きさは無い。小さい合板を買うか、ホームセンターで切ってもらう</li>
+    <li>はかりは手持ちの物（底板・はかりの板 各300×160×12、ロードセル、スペーサー5mm×2）をそのまま使う</li>
+  </ul>
+  <div class="note"><b>確認してほしいこと</b><br>
+  ① <b>D-16にホースの穴</b>：温風ホースはステップの下のFFヒーターから上がってくるので、D-16のD-2側（D-2から144の範囲）に穴が要る。位置と大きさは現物で合わせる<br>
+  ② <b>D-16の受け</b>：D-16はステップの上では下が空く。D-2・D-4・D-7に付ける受け（角材か金具）で支える<br>
+  ③ <b>缶を入れるときの高さ</b>：缶を置く位置決めのL金具の高さは、このモデルに入れていない。缶をL金具の上まで持ち上げて入れる向きなら、D-15をその分上げる<br>
+  ④ <b>レンジの上の排気</b>：天板とのすき間は6のまま（シャープの指定は天面から10cm以上）<br>
+  ⑤ <b>軽油を室内に置く</b>：臭いとこぼれの対策（受け皿など）を決める</div>
+</div>
+</div></body></html>
